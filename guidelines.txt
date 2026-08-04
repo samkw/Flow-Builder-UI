@@ -1,0 +1,14 @@
+To start backend server:
+	1.Go to to backend folder : cd backend
+	2.Create virtual environment : python -m venv venv
+	3.Activate virtual environment
+		- windows: venv\Scripts\activate
+		- mac : source venv/bin/activate
+	4.Install packages : pip install -r dependencies.txt
+	5.Run Server : uvicorn main:app --reload
+
+
+To start frontend:
+	1.Move to frontend folder : cd frontend
+	2.Install packages : npm i / yarn install
+	3.Run Frontend : npm start / yarn start
